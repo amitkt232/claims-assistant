@@ -1,3 +1,6 @@
 # Git Conflict Practice
 
-Status:  Updated on main
+Status: Resolved after merging both branches.
+
+Main branch update: Updated on main.
+Feature branch update: Updated by feature branch.
