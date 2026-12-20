@@ -1,3 +1,3 @@
 # Git Conflict Practice
 
-Status: Initial
+Status:  Updated by feature branch
