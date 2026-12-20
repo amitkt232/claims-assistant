@@ -1,0 +1,5 @@
+claim_id,customer,amount,status
+101,Rahul,5000,Approved
+102,Priya,8000,Pending
+103,Amit,3500,Rejected
+104,Sneha,12000,Approved

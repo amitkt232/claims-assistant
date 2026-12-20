@@ -1,0 +1,4 @@
+
+{"claim_id": "CLM101", "amount": 5000, "approved": true}
+{"claim_id": "CLM102", "amount": 7500, "approved": false}
+{"claim_id": "CLM103", "amount": 3000, "approved": true}

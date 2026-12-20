@@ -1,0 +1,4 @@
+claim_id,amount,approved
+CLM101,5000,True
+CLM102,7500,False
+CLM103,3000,True
